@@ -1,0 +1,7 @@
+
+/* ===== DEMO MODE ===== */
+* { pointer-events: none; }
+.demo-banner { background:#332200; color:#ffcc66; padding:8px; text-align:center; font-size:12px; }
+body { animation: fadeIn 1.2s ease-out; }
+@keyframes fadeIn { from {opacity:0;} to {opacity:1;} }
+.sensitive { filter: blur(6px); }

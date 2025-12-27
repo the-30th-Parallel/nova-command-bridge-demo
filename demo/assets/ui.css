@@ -1,0 +1,80 @@
+/* === 30th Parallel Command Bridge — UI BASE === */
+
+body {
+  margin: 0;
+  background: #0b0f1a;
+  color: #eaeaf0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+#bridge-title-wrapper {
+  text-align: center;
+  margin-top: 24px;
+}
+
+.top-line {
+  font-size: 14px;
+  letter-spacing: 2px;
+  opacity: 0.7;
+}
+
+.bottom-line {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.bridge-panel {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 24px;
+  background: rgba(255,255,255,0.04);
+  border-radius: 14px;
+  box-shadow: 0 0 40px rgba(0,0,0,0.4);
+}
+
+.button-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+button {
+  background: rgba(255,255,255,0.08);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 10px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: rgba(255,255,255,0.18);
+t
+}
+
+/* Drawer shell */
+.drawer {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 280px;
+  background: #141a2a;
+  border-radius: 14px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.6);
+  padding: 14px;
+}
+
+.drawer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.drawer-close {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+}

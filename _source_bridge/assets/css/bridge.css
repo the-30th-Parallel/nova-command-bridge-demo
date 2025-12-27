@@ -1,0 +1,109 @@
+/* ==================================================
+   Nova Neural Network — Command Bridge
+   File: bridge.css
+   Path: /var/www/bridge/assets/css/bridge.css
+   Version: v0.11.2-STABLE
+   Created: 2025-12-23
+   Purpose: Clean baseline CSS (no overlays, no opacity traps)
+================================================== */
+
+/* ---------- RESET (SAFE) ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #000;
+  color: #e6e6e6;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+/* ---------- ROOT APP CONTAINER ---------- */
+#bridge,
+#command-bridge,
+.main-container {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* ---------- BACKGROUND ---------- */
+.bridge-background {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(
+    circle at top,
+    #0a1a2f 0%,
+    #050b14 55%,
+    #000 100%
+  );
+}
+
+/* ---------- HEADER ---------- */
+.bridge-header {
+  margin: 3rem auto 2rem;
+  padding: 2rem 3rem;
+  max-width: 1100px;
+  text-align: center;
+  border-radius: 14px;
+  background: linear-gradient(
+    to bottom,
+    rgba(20, 40, 80, 0.75),
+    rgba(10, 20, 45, 0.65)
+  );
+  backdrop-filter: blur(10px);
+}
+
+.bridge-header h1 {
+  margin: 0;
+  font-size: 3rem;
+  letter-spacing: 0.15em;
+  color: #ffd966;
+}
+
+.bridge-header h2 {
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  letter-spacing: 0.25em;
+  color: #c9d6ff;
+}
+
+/* ---------- STATUS BAR ---------- */
+.status-bar {
+  margin: 1.5rem auto;
+  max-width: 900px;
+  padding: 0.75rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 999px;
+  background: rgba(15, 30, 55, 0.6);
+  backdrop-filter: blur(8px);
+  font-size: 0.85rem;
+}
+
+/* ---------- PANELS (SAFE GLASS) ---------- */
+.panel {
+  margin: 1.5rem auto;
+  padding: 1.5rem;
+  max-width: 1100px;
+  border-radius: 12px;
+  background: rgba(18, 32, 58, 0.65);
+  backdrop-filter: blur(8px);
+}
+
+/* ---------- FOOTER ---------- */
+.bridge-footer {
+  margin-top: 4rem;
+  padding: 1rem 2rem;
+  text-align: center;
+  font-size: 0.75rem;
+  color: #9aa4c7;
+}
